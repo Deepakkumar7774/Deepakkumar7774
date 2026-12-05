@@ -13,7 +13,7 @@ I build deterministic data pipelines, automated reporting workflows, and resilie
 ---
 
 ### 💼 Experience & Work
-* **Nexalytics AI** *(Systems & Data Automation — Feb 2026 – Present)*: Architecting schema validation gates, idempotent state checkpoints, and reliable execution workflows (`nexalytics-ai-eta.vercel.app`).
+* **Nexalytics AI** *(Systems & Data Automation — Feb 2026 – Present)*: Architecting schema validation gates, idempotent state checkpoints, and reliable execution workflows [nexalytics-ai-eta.vercel.app](https://nexalytics-ai-eta.vercel.app).
 * **NTPC Limited** *(Apprentice — Jan 2025 – Jan 2026)*: Managed workforce training tracking, man-days/attendance records, and structured reporting for 500+ personnel across AP, SAP, and CP workflows.
 * **Labmentix** *(Data Analytics Intern — Jan 2025 – Jul 2025)*: Built SQL/Python data transformation workflows and interactive Power BI dashboards across e-commerce and healthcare datasets.
 * **KultureHire** *(Data Analytics Intern — Nov 2024 – Feb 2025)*: Cleaned and structured datasets, ran statistical trend analysis, and built Excel & Power BI reporting views.
