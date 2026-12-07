@@ -29,7 +29,7 @@ I build deterministic data pipelines, automated reporting workflows, and resilie
 
 ### 📫 Connect
 * **LinkedIn:** [linkedin.com/in/deepakkumar7774](https://www.linkedin.com/in/deepakkumar7774)
-* **GitHub:** [github.com/Deepakkumar7774](https://github.com/Deepakkumar7774) | [github.com/nexalyticsai](https://github.com/nexalyticsai)
+* **GitHub:** [github.com/Deepakkumar7774](https://github.com/Deepakkumar7774) | 
 * **Live Sandbox:** [nexalytics-ai-eta.vercel.app](https://nexalytics-ai-eta.vercel.app)
 * **Email:** deepakkumarsingh7774@gmail.com
 
