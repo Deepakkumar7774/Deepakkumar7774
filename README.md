@@ -6,7 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-deepakkumar7774-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deepakkumar7774)
 [![GitHub](https://img.shields.io/badge/GitHub-Deepakkumar7774-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Deepakkumar7774)
-[![Live Sandbox](https://img.shields.io/badge/Live_Sandbox-nexalytics.ai-00E5FF?style=for-the-badge&logo=vercel&logoColor=0A0F1C)](https://nexalytics-ai-eta.vercel.app)
+[![Live Sandbox](https://img.shields.io/badge/Live_Sandbox-nexalytics.ai-00E5FF?style=for-the-badge&logo=vercel&logoColor=0A0F1C)](https://nexalytics-ai-eta.vercel.app/#sandbox)
 
 </div>
 
