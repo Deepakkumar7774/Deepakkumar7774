@@ -6,7 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-deepakkumar7774-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deepakkumar7774)
 [![GitHub](https://img.shields.io/badge/GitHub-Deepakkumar7774-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Deepakkumar7774)
-[![Live Sandbox](https://img.shields.io/badge/Live_Sandbox-nexalytics--ai-00E5FF?style=for-the-badge&logo=vercel&logoColor=0A0F1C)](https://nexalytics-ai-eta.vercel.app)
+[![Live Sandbox](https://img.shields.io/badge/Live_Sandbox-nexalytics.ai-00E5FF?style=for-the-badge&logo=vercel&logoColor=0A0F1C)](https://nexalytics-ai-eta.vercel.app)
 
 </div>
 
@@ -26,7 +26,7 @@ I build deterministic data pipelines, automated reporting workflows, and resilie
 
 ## 💼 Experience & Work
 
-- **Nexalytics AI** *(Principal Systems & Data Architect — Feb 2026 – Present)*: Architecting schema validation gates, idempotent state checkpoints, and reliable execution workflows — [nexalytics-ai-eta.vercel.app](https://nexalytics-ai-eta.vercel.app).
+- **Nexalytics AI** *(Principal Systems & Data Architect — Feb 2026 – Present)*: Architecting schema validation gates, idempotent state checkpoints, and reliable execution workflows — [nexalytics.ai](https://nexalytics-ai-eta.vercel.app).
 - **NTPC Limited** *(Apprentice — Jan 2025 – Jan 2026)*: Managed workforce training tracking, man-days/attendance records, and structured reporting for 500+ personnel across AP, SAP, and CP workflows.
 - **Labmentix** *(Data Analytics Intern — Jan 2025 – Jul 2025)*: Built SQL/Python data transformation workflows and interactive Power BI dashboards across e-commerce and healthcare datasets.
 - **KultureHire** *(Data Analytics Intern — Nov 2024 – Feb 2025)*: Cleaned and structured datasets, ran statistical trend analysis, and built Excel & Power BI reporting views.
@@ -64,7 +64,5 @@ I build deterministic data pipelines, automated reporting workflows, and resilie
 
 - **LinkedIn:** [linkedin.com/in/deepakkumar7774](https://www.linkedin.com/in/deepakkumar7774)
 - **GitHub:** [github.com/Deepakkumar7774](https://github.com/Deepakkumar7774)
-- **Live Sandbox:** [nexalytics-ai-eta.vercel.app](https://nexalytics-ai-eta.vercel.app)
+- **Live Sandbox:** [nexalytics.ai](https://nexalytics-ai-eta.vercel.app)
 - **Email:** [deepakkumarsingh7774@gmail.com](mailto:deepakkumarsingh7774@gmail.com)
-
-
